@@ -181,6 +181,11 @@ latency_experiment/
 └─ 05_Logic_gate_Latency_(Hexa_74HC04)/
 ```
 
+## 기여
+
+- 실험 설계, 회로 구성, 오실로스코프 측정: SungMin
+- 어셈블리 코드 작성, 측정 결과 분석: [Claude](https://claude.ai) (Anthropic)의 도움을 받았다.
+
 ## 참고
 
 - Microchip(Atmel), *ATmega328P Datasheet* (7810D–AVR–01/15)
