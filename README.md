@@ -183,7 +183,7 @@ latency_experiment/
 
 ## 기여
 
-- 실험 설계, 회로 구성, 오실로스코프 측정: SungMin
+- 실험 설계, 회로 구성, 오실로스코프 측정: T0-220
 - 어셈블리 코드 작성, 측정 결과 분석: [Claude](https://claude.ai) (Anthropic)의 도움을 받았다.
 
 ## 참고
